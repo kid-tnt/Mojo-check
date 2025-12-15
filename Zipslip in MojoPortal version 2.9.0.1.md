@@ -17,7 +17,7 @@ CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Trave
 Use python script to build a archive 
 ![](attachments/craft.png)
 - Require valid layout.master, theme.skin file
-- error.htm is payload file we want override. 
+- error.htm is payload file we want overwrited. 
 
 
 **Step 1: Access endpoint /DesignTools/SkinList.aspx**
@@ -33,7 +33,7 @@ Require admin
 Result 
 ![](attachments/result.png)
 
-We can override existed file, upload new file but limit extension in whitelist
+We can overwrite existed file, upload new file but limit extension in whitelist
 
 ## Fix
 I found information at https://www.mojoportal.com/mojoportal-2-9-1 stating that some bugs related to zip files have been fixed. This may be why I cannot confirm the bug on the higher version.
